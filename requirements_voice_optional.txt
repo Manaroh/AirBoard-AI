@@ -1,0 +1,3 @@
+# Optionnel pour utiliser le microphone avec SpeechRecognition.
+# Installez seulement si vous voulez lancer: python main.py --voice
+PyAudio>=0.2.14
